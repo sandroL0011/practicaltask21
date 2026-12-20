@@ -1,0 +1,45 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --color-bg: #0f172a;
+    --color-card: #1e293b;
+    --color-text: #e2e8f0;
+    --color-accent: #fbbf24;
+}
+
+body {
+    font-family: system-ui, sans-serif;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    line-height: 1.6;
+}
+
+.parking {
+    max-width: 460px;
+    margin: 56px auto;
+    padding: 32px 24px;
+    background-color: var(--color-card);
+    border-radius: 16px;
+}
+
+.parking-title {
+    margin-bottom: 8px;
+    color: var(--color-accent);
+}
+
+.parking-text {
+    margin-bottom: 16px;
+}
+
+.parking-rules {
+    margin-bottom: 16px;
+    padding-left: 20px;
+}
+
+.parking-hint {
+    font-size: 14px;
+}
